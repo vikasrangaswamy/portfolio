@@ -3,7 +3,7 @@
   "realName": "VIKAS RANGASWAMY",
   "avatar": "https://assets.leetcode.com/users/VIKAS_RANGASWAMY/avatar_1626924383.png",
   "country": null,
-  "ranking": 2345413,
+  "ranking": 2347456,
   "totals": {
     "All": 66,
     "Easy": 31,
@@ -11,10 +11,10 @@
     "Hard": 0
   },
   "questionTotals": {
-    "All": 4137,
+    "All": 4138,
     "Easy": 979,
     "Medium": 2160,
-    "Hard": 998
+    "Hard": 999
   },
   "calendar": {
     "streak": 4,
@@ -77,5 +77,5 @@
       "1788652800": 3
     }
   },
-  "fetchedAt": "2026-12-06T15:38:17.475Z"
+  "fetchedAt": "2026-12-08T18:22:32.311Z"
 }
